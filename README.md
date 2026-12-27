@@ -12,6 +12,8 @@ The free dashboard app from the Coming Wealth Trading Community. It shows your s
 
 On a phone or iPad? You don't need a download. Just open [comingwealth.duckdns.org](https://comingwealth.duckdns.org) in your browser.
 
+![List of markets with price, 24-hour change and volume](images/markets.png)
+
 ## Sign in
 
 1. Send `/start` to [our bot on Telegram](https://t.me/TradingCommunktyBot) and wait until you are approved.
@@ -25,6 +27,10 @@ On a phone or iPad? You don't need a download. Just open [comingwealth.duckdns.o
 - **Statistics:** result, win rate and history of your trades
 - **Leaderboards:** biggest winners and losers over 24 hours, 7 days and 30 days
 - **Languages:** English and German
+
+![Bitcoin chart with price alert](images/chart.png)
+
+The screenshots show a demo account with play money.
 
 ## FAQ
 
