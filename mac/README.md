@@ -1,24 +1,24 @@
-# Trading Bot auf dem Mac installieren
+# Install Trading Bot on a Mac
 
-Du brauchst mindestens macOS 13.
+You need macOS 13 or newer.
 
-## 1. Herunterladen
+## 1. Download
 
-Welchen Chip dein Mac hat, steht unter Apfel-Menü → „Über diesen Mac“.
+To see which chip your Mac has, open the Apple menu → "About This Mac".
 
-- [Mac mit Apple-Chip (M1 oder neuer)](https://github.com/fx152/Coming-Wealth-community-bot/releases/latest/download/Trading-Bot-Mac.zip)
-- [Mac mit Intel-Chip](https://github.com/fx152/Coming-Wealth-community-bot/releases/latest/download/Trading-Bot-Mac-Intel.zip)
+- [Mac with Apple chip (M1 or newer)](https://github.com/fx152/Coming-Wealth-community-bot/releases/latest/download/Trading-Bot-Mac.zip)
+- [Mac with Intel chip](https://github.com/fx152/Coming-Wealth-community-bot/releases/latest/download/Trading-Bot-Mac-Intel.zip)
 
-## 2. Installieren
+## 2. Install
 
-1. Öffne die ZIP-Datei und zieh „Trading Bot“ in den Ordner „Programme“.
-2. Öffne die App und schließ die Warnung.
-3. Geh zu Systemeinstellungen → Datenschutz & Sicherheit und klick auf „Dennoch öffnen“.
+1. Open the ZIP file and drag "Trading Bot" into your "Applications" folder.
+2. Open the app and close the warning.
+3. Go to System Settings → Privacy & Security and click "Open Anyway".
 
-Die Warnung kommt nur beim ersten Mal, weil die App nicht bei Apple registriert ist.
+The warning only appears the first time, because the app is not registered with Apple.
 
-## 3. Anmelden
+## 3. Sign in
 
-Schick [unserem Bot](https://t.me/TradingCommunktyBot) `/dashboard` und gib Adresse und Code in der App ein.
+Send `/dashboard` to [our bot](https://t.me/TradingCommunktyBot) and enter the address and code in the app.
 
-[Zurück zur Startseite](../README.md)
+[Back to the main page](../README.md)

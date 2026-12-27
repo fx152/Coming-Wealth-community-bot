@@ -1,21 +1,21 @@
-# Trading Bot auf Windows installieren
+# Install Trading Bot on Windows
 
-Du brauchst Windows 10 oder 11.
+You need Windows 10 or 11.
 
-## 1. Herunterladen
+## 1. Download
 
-- [Trading Bot für Windows](https://github.com/fx152/Coming-Wealth-community-bot/releases/latest/download/Trading-Bot-Windows.zip)
+- [Trading Bot for Windows](https://github.com/fx152/Coming-Wealth-community-bot/releases/latest/download/Trading-Bot-Windows.zip)
 
-## 2. Installieren
+## 2. Install
 
-1. Klick mit rechts auf die ZIP-Datei und wähl „Alle extrahieren“.
-2. Öffne im neuen Ordner „Trading Bot.exe“.
-3. Klick bei der Warnung auf „Weitere Informationen“ und dann auf „Trotzdem ausführen“.
+1. Right-click the ZIP file and choose "Extract All".
+2. Open "Trading Bot.exe" in the new folder.
+3. When the warning appears, click "More info" and then "Run anyway".
 
-Die Warnung kommt, weil die App nicht bei Microsoft registriert ist.
+The warning appears because the app is not registered with Microsoft.
 
-## 3. Anmelden
+## 3. Sign in
 
-Schick [unserem Bot](https://t.me/TradingCommunktyBot) `/dashboard` und gib Adresse und Code in der App ein.
+Send `/dashboard` to [our bot](https://t.me/TradingCommunktyBot) and enter the address and code in the app.
 
-[Zurück zur Startseite](../README.md)
+[Back to the main page](../README.md)
