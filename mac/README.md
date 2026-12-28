@@ -1,5 +1,7 @@
 # Install Trading Bot on a Mac
 
+![Mac](../images/device-mac.png)
+
 You need macOS 13 or newer.
 
 ## 1. Download

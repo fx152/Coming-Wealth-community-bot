@@ -1,5 +1,7 @@
 # Install Trading Bot on Windows
 
+![Windows](../images/device-windows.png)
+
 You need Windows 10 or 11.
 
 ## 1. Download
