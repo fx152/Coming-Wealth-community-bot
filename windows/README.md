@@ -6,7 +6,7 @@ You need Windows 10 or 11.
 
 ## 1. Download
 
-- [Trading Bot for Windows](https://github.com/fx152/Coming-Wealth-community-bot/releases/latest/download/Trading-Bot-Windows.zip)
+- [Trading Bot for Windows](https://github.com/fx152/Coming-Wealth-community-bot/releases/download/v1.0.0/Trading-Bot-Windows.zip)
 
 ## 2. Install
 

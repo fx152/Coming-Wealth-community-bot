@@ -17,9 +17,9 @@ You start with **play money at live prices**, so you can learn how it all works 
 
 | Your device | Get the app | Guide |
 | --- | --- | --- |
-| Mac with Apple chip (M1 or newer) | [**Download**](https://github.com/fx152/Coming-Wealth-community-bot/releases/latest/download/Trading-Bot-Mac.zip) (121 MB) | [Mac](mac/README.md) |
-| Mac with Intel chip | [**Download**](https://github.com/fx152/Coming-Wealth-community-bot/releases/latest/download/Trading-Bot-Mac-Intel.zip) (127 MB) | [Mac](mac/README.md) |
-| Windows 10 and 11 | [**Download**](https://github.com/fx152/Coming-Wealth-community-bot/releases/latest/download/Trading-Bot-Windows.zip) (159 MB) | [Windows](windows/README.md) |
+| Mac with Apple chip (M1 or newer) | [**Download**](https://github.com/fx152/Coming-Wealth-community-bot/releases/download/v1.0.0/Trading-Bot-Mac-M.zip) (121 MB) | [Mac](mac/README.md) |
+| Mac with Intel chip | [**Download**](https://github.com/fx152/Coming-Wealth-community-bot/releases/download/v1.0.0/Trading-Bot-Mac-Intel.zip) (127 MB) | [Mac](mac/README.md) |
+| Windows 10 and 11 | [**Download**](https://github.com/fx152/Coming-Wealth-community-bot/releases/download/v1.0.0/Trading-Bot-Windows.zip) (159 MB) | [Windows](windows/README.md) |
 | iPhone, iPad and Android | [**Open in your browser**](https://comingwealth.duckdns.org) | [Phone](phone/README.md) |
 
 ## Get started

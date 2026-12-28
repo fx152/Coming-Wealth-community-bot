@@ -8,8 +8,8 @@ You need macOS 13 or newer.
 
 To see which chip your Mac has, open the Apple menu → "About This Mac".
 
-- [Mac with Apple chip (M1 or newer)](https://github.com/fx152/Coming-Wealth-community-bot/releases/latest/download/Trading-Bot-Mac.zip)
-- [Mac with Intel chip](https://github.com/fx152/Coming-Wealth-community-bot/releases/latest/download/Trading-Bot-Mac-Intel.zip)
+- [Mac with Apple chip (M1 or newer)](https://github.com/fx152/Coming-Wealth-community-bot/releases/download/v1.0.0/Trading-Bot-Mac-M.zip)
+- [Mac with Intel chip](https://github.com/fx152/Coming-Wealth-community-bot/releases/download/v1.0.0/Trading-Bot-Mac-Intel.zip)
 
 ## 2. Install
 
